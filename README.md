@@ -1,9 +1,9 @@
 <p align="center">
-Hey there! I'm Balqis 
+Hey there!
 </p>
 
 <p align="center">
-<img width="800" height="259" alt="𝘼𝙙𝙖 𝙒𝙤𝙣𝙜 𝙃𝙚𝙖𝙙𝙚𝙧" src="https://github.com/user-attachments/assets/91810289-9179-4f02-a252-b376e963634a" />
+<img width="736" height="414" alt="download (4)" src="https://github.com/user-attachments/assets/c97da396-95d6-43c2-8e96-147e8a379327" />
 </p>
 
 <p align="center">
